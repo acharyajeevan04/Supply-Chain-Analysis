@@ -116,8 +116,3 @@ jupyter notebook notebooks/03_demand_forecasting.ipynb
 
 ---
 
-## 📬 Contact
-
-**Acharya Jeevan Janardhan**  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
